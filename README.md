@@ -3,7 +3,6 @@
 👨‍💻 Suporte Técnico N2 | Futuro DevOps | Estudante de Sistemas de Informação  
 📍 Viamão – RS  
 📧 antonieduardo0010@gmail.com  
-📞 (51) 98171-4774  
 🔗 [LinkedIn](https://www.linkedin.com/in/antoni-cunha)
 
 ## Sobre mim
